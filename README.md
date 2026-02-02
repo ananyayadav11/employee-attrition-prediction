@@ -68,3 +68,33 @@ Employee attrition is costly for organizations, with replacement costs averaging
 
 ## 🚀 How to Run Locally
 ```bash
+# Clone repository
+git clone https://github.com/YOUR-USERNAME/employee-attrition-predictor.git
+
+# Navigate to directory
+cd employee-attrition-predictor
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the app
+streamlit run app.py
+```
+## 📂 Project Structure
+```
+├── app.py                    # Main Streamlit application
+├── attrition_model.pkl       # Trained Random Forest model
+├── scaler.pkl                # Feature scaler
+├── encoder.pkl               # Categorical encoder
+├── feature_info.pkl          # Feature metadata
+├── requirements.txt          # Python dependencies
+└── README.md                 # Project documentation
+```
+
+## 🎓 Learning Outcomes
+
+- Handling imbalanced datasets with SMOTE
+- Threshold optimization for business objectives
+- End-to-end ML pipeline from training to deployment
+- Building production-ready web applications
+- Translating model metrics into business value
